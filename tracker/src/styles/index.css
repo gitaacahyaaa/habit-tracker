@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{--bg:250 246 238;--card:255 255 255;--ink:62 53 45;--muted:140 128 115;--line:236 228 214;--accent:143 168 139;--soft:231 239 227}
+[data-theme='pink']{--accent:214 140 150;--soft:251 232 234}
+[data-theme='butter']{--accent:208 169 78;--soft:250 241 210}
+.dark{--bg:30 28 25;--card:43 40 36;--ink:240 233 222;--muted:165 155 142;--line:64 59 52;--soft:58 64 55}
+html,body,#root{min-height:100%}
+body{@apply bg-bg text-ink font-sans antialiased}
+h1,h2,.font-display{@apply font-serif}
+button{@apply transition-colors}
+.input{@apply w-full rounded-xl border border-line bg-card px-3 py-2 text-sm outline-none focus:border-accent}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-full bg-accent px-4 py-2 text-sm font-semibold text-white shadow-soft hover:opacity-90 active:scale-95 transition}
+.btn-ghost{@apply inline-flex items-center justify-center gap-2 rounded-full border border-line bg-card px-4 py-2 text-sm font-medium hover:bg-soft active:scale-95 transition}
+::-webkit-scrollbar{height:8px;width:8px}::-webkit-scrollbar-thumb{background:rgb(var(--line));border-radius:8px}

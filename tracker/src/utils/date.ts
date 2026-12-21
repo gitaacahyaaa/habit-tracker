@@ -1,0 +1,14 @@
+export const pad = (n: number) => String(n).padStart(2, '0');
+export const key = (y: number, m: number, d: number) => `${y}-${pad(m + 1)}-${pad(d)}`;
+export const parse = (k: string) => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d); };
+export const fmt = (d: Date) => key(d.getFullYear(), d.getMonth(), d.getDate());
+export const addDays = (k: string, n: number) => { const d = parse(k); d.setDate(d.getDate() + n); return fmt(d); };
+export const dow = (k: string) => parse(k).getDay();
+export const dim = (y: number, m: number) => new Date(y, m + 1, 0).getDate();
+export const todayKey = (tz: string) => { try { return new Date().toLocaleDateString('en-CA', { timeZone: tz }); } catch { return fmt(new Date()); } };
+export const hourIn = (tz: string) => { try { return Number(new Date().toLocaleString('en-GB', { timeZone: tz, hour: 'numeric', hour12: false })) % 24; } catch { return new Date().getHours(); } };
+export const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+export const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+export const monthLabel = (y: number, m: number) => `${MONTHS[m]} ${y}`;
+export const longDate = (k: string) => parse(k).toLocaleDateString('en-US', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+export const shortDate = (k: string) => parse(k).toLocaleDateString('en-US', { weekday: 'short', day: 'numeric', month: 'short' });
