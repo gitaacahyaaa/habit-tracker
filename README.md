@@ -136,4 +136,4 @@ Released under the [MIT License](LICENSE).
 
 ---
 
-<div align="center">Made with 🌸 and small steps every day.</div>
+<div align="center">Made with ❤️ and small steps every day.</div>
