@@ -62,7 +62,7 @@ Check-ins are stored **per calendar date**, so every month has its own tracking 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/little-steps.git
+git clone https://github.com/gitaacahyaaa/little-steps.git
 cd little-steps
 
 # 2. Install dependencies
